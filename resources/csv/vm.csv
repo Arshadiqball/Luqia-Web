@@ -1,0 +1,1418 @@
+43,DB9,5
+51,Vantage,5
+55,A1,6
+57,A3,6
+60,A5,6
+61,A6,6
+63,A7,6
+64,A8,6
+66,Audi TT,6
+67,Q3,6
+68,Q5,6
+69,Q7,6
+70,R8,6
+72,RS4,6
+73,RS5,6
+74,RS6,6
+75,RS7,6
+77,S3,6
+79,S5,6
+80,S6,6
+81,S7,6
+82,S8,6
+87,Arnage,8
+90,Continental,8
+92,Continental GT,8
+93,Continental GTC,8
+95,Flying Spur,8
+96,Mulsanne,8
+100,1-Series,9
+101,2-Series,9
+2,146,1
+3,147,1
+4,156,1
+6,166,1
+7,33,1
+8,4C,1
+9,8C Competizione,1
+10,8C Competizione Coupe,1
+11,8C Spider,1
+12,90,1
+85,A1,7
+56,A2,6
+58,A3 E-Tron,6
+59,A4 All Road Quattro,6
+54,A4 All Road Quattro,6
+86,A5,7
+62,A6 All Road Quattro,6
+88,Azure,8
+19,B10,2
+20,B3,2
+21,B3 (2007),2
+22,B3 (2013),2
+23,B4,2
+24,B5,2
+25,B5 (2010),2
+26,B6,2
+27,B6 (2012),2
+28,B7,2
+29,B7 (2009),2
+13,Brera,1
+89,Brooklands,8
+91,Continental Flying Spur,8
+94,Continental Super Sports,8
+30,D10,2
+41,Cygnet,5
+31,D3,2
+32,D3 (2013),2
+33,D4,2
+34,D5,2
+42,DB7,5
+44,DBS,5
+39,Falcon,4
+38,GT,3
+15,GT,1
+16,GTV,1
+40,Leyland,4
+17,Mito,1
+97,New Continental GT,8
+98,New Continental GTC,8
+45,ONE-77,5
+35,Roadster,2
+36,Roadster S,2
+71,RS3,6
+76,RS8,6
+78,S4,6
+18,Spider,1
+83,TT,6
+84,TTS,6
+99,Turbo,8
+47,V12 Vantage,5
+48,V8 Vantage,5
+52,Virage,5
+37,XD3,2
+53,Zagato,5
+46,Rapide,5
+49,Vanquish,5
+104,3-Series,9
+106,4-Series,9
+107,5-Series,9
+109,6-Series,9
+110,7-Series,9
+114,M2,9
+115,M3,9
+116,M4,9
+117,M5,9
+118,M6,9
+119,X 4,9
+120,X1,9
+121,X3,9
+122,X4,9
+123,X5,9
+124,X5 M,9
+125,X6,9
+126,X6 M,9
+156,ATS,14
+157,ATS-V,14
+160,CTS,14
+161,CTS-V,14
+165,Escalade,14
+175,XTS,14
+198,Camaro,18
+199,Caprice,18
+200,Captiva,18
+103,2er Gran Tourer,9
+105,3er GT,9
+108,5er GT,9
+155,62,14
+111,8-Series,9
+182,A11 WindCloud,17
+183,Arrizo 7,17
+192,Astro,18
+193,Avalanche,18
+194,Aveo,18
+195,Aveo5,18
+196,Barina,18
+197,Blazer,18
+158,BLS,14
+130,BS4,10
+131,BS6,10
+201,Caravan,18
+159,Catera,14
+202,Cavalier,18
+142,Century,12
+176,Classic 7,15
+179,CS35,16
+180,CS75,16
+162,Deville,14
+163,DTS,14
+185,E5,17
+186,E8,17
+181,EADO,16
+164,Eldorado,14
+143,Enclave,12
+166,ESV,14
+150,F3,13
+151,F3-AT,13
+152,F3R,13
+153,F6,13
+134,FSV,10
+133,FRV Cross,10
+132,FRV,10
+138,Grand Sport,11
+135,H530,10
+112,I3,9
+113,I8,9
+136,Jinbei Hammer Head,10
+144,Lacrosse,12
+145,Lesabre,12
+146,Park Avenue,12
+147,Rainier,12
+148,Regal,12
+187,S11 QQ,17
+154,S6,13
+177,Seven,15
+168,Seville,14
+169,SLS,14
+178,Super 7,15
+171,STS,14
+172,STS-V,14
+149,Super-Series,12
+139,Super Sport,11
+188,T11 Tiggo,17
+190,Tiggo 5,17
+189,Tiggo,17
+137,V5,10
+191,V5 Crossover,17
+140,Veyron,11
+141,Vitesse,11
+173,XLR,14
+174,XLR-V,14
+127,Z3,9
+128,Z4,9
+129,Z8,9
+206,Corvette,18
+207,Cruze,18
+216,Impala,18
+220,Malibu,18
+227,Silverado,18
+228,Sonic,18
+229,Spark,18
+231,Suburban,18
+233,Tahoe,18
+238,Traverse,18
+239,Trax,18
+245,200,20
+246,200C,20
+249,300C,20
+250,300M,20
+248,300 M,20
+251,Aspen,20
+252,Avenger,20
+273,AX,21
+274,Axel,21
+276,Berlingo PKW,21
+275,Berlingo,21
+280,C1,21
+281,C2,21
+282,C3,21
+283,C3 Picasso,21
+284,C4,21
+285,C4 AirCross,21
+286,C4 Cactus,21
+287,C4 Picasso,21
+288,C5,21
+289,C6,21
+277,C-Crosser,21
+243,CEO,19
+278,C-Elysee,21
+253,Centura,20
+254,Charger,20
+203,Chevy,18
+204,Cobalt,18
+205,Colorado,18
+255,Concorde,20
+256,Cordoba,20
+257,Crossfire,20
+208,CSV,18
+279,C-Zero,21
+302,Dokker,23
+291,DS3,21
+292,DS4,21
+293,DS5,21
+209,Elcamino,18
+210,Epica,18
+211,Equinox,18
+212,Evanda,18
+213,Explorer,18
+214,Express,18
+258,Grand Voyager,20
+215,HHR,18
+259,Intrepid,20
+217,Kalos,18
+218,Lacetti,18
+260,Lebaron,20
+261,LHS,20
+304,Lodgy,23
+219,Lumina,18
+221,Matiz,18
+294,Nemo PKW,21
+262,Neon,20
+264,Newport,20
+222,Nubira,18
+223,Optra,18
+224,Orlando,18
+265,Pacifica,20
+295,Picasso,21
+266,Pick Up,20
+225,Pick Up,18
+296,Pluriel,21
+267,Prowler,20
+268,PT Cruiser,20
+226,Rezzo,18
+297,Saxo,21
+269,Sebring,20
+230,SSR,18
+270,Stratus,20
+234,Terrain,18
+271,Town,20
+235,Tracker,18
+237,Trans Sport,18
+232,T-Series,18
+244,UFO,19
+240,Uplander,18
+241,Venture,18
+300,Veryca,22
+242,Volt,18
+272,Voyager,20
+298,Xsara,21
+299,Xsara Picasso,21
+301,Z7,22
+330,Materia,25
+333,Sirion,25
+334,Terios,25
+340,Challenger,26
+341,Charger,26
+344,Durango,26
+366,488,29
+394,500,30
+356,126,29
+388,127,30
+390,131,30
+391,132,30
+392,133,30
+393,1400,30
+357,206,29
+358,306,29
+359,308,29
+360,355,29
+361,360,29
+362,360 Modena F1,29
+363,430,29
+364,456,29
+365,458,29
+395,500L,30
+367,512,29
+368,550 Barchetta,29
+369,550 Maranello,29
+370,575,29
+371,575M,29
+372,599,29
+373,599 GTB,29
+374,612,29
+397,Abarth,30
+323,Applause,25
+337,Avenger,26
+398,Barchrtta,30
+399,Brava,30
+400,Bravo,30
+338,Caliber,26
+375,California,29
+376,California T,29
+339,Caravan,26
+324,Charade,25
+308,Cielo,24
+325,Copen,25
+401,Croma,30
+354,Cruiser,28
+326,Cuore,25
+342,Dakota,26
+343,Dart,26
+328,Deluxe,25
+402,Doblo,30
+403,Doblo Neu,30
+404,Ducato,30
+405,Duna,30
+377,Enzo,29
+309,Espero,24
+310,Evanda,24
+378,F12,29
+379,F40,29
+380,F430,29
+381,F50,29
+383,F575M F1,29
+382,F575 SuperAmerica,29
+384,FF,29
+406,Fiorino,30
+408,Grande Punto,30
+329,Gran Max,25
+385,GTO,29
+352,H30 Cross,27
+345,Journey,26
+311,Kalos,24
+386,LA,29
+312,Lacetti,24
+313,Lanos,24
+346,Laramie,26
+314,Leganza,24
+305,Logan,23
+306,Logan MCV,23
+347,Magnum,26
+315,Matiz,24
+331,Mira,25
+316,Musso,24
+348,Neon,26
+317,Nova,24
+318,Nubira,24
+319,Racer,24
+350,Ram,26
+320,Rexton,24
+321,Rezzo,24
+332,Rocky,25
+353,S30,27
+307,Sandero,23
+387,SuperAmerica,29
+322,Tacuma,24
+335,Trevis,25
+351,Viper,26
+336,YRV,25
+410,LINEA,30
+435,Eco Sport,32
+436,Edge,32
+437,Escape,32
+441,Expedition,32
+443,Explorer,32
+445,F150,32
+447,Fiesta,32
+448,Figo,32
+450,Flex,32
+451,Focus,32
+455,Fusion,32
+465,Mustang,32
+471,Ranger,32
+477,Taurus,32
+498,Acadia,36
+506,Sierra 1500,36
+509,Yukon,36
+430,B-Max,32
+431,Bronco,32
+499,Canyon,36
+490,CK,35
+432,C-Max,32
+433,Contour,32
+434,Crown Victoria,32
+511,Deer,37
+500,Denali,36
+492,Emgrand 8,35
+493,Emgrand X7,35
+501,Envoy,36
+438,Escort,32
+439,Everest,32
+440,Excursion,32
+442,Expedition EL,32
+446,Fairlane,32
+449,Five Hundred,32
+452,Focus C-Max,32
+453,Focus Electric,32
+454,Freestar,32
+444,F-Series,32
+487,GA3,34
+488,GA5,34
+456,Galaxy,32
+494,GC2,35
+495,GC6,35
+496,GC7,35
+457,Granada,32
+489,GS5,34
+497,GX2,35
+409,IDEA,30
+502,Jimmy,36
+459,KA,32
+428,Karma,31
+460,Kuga,32
+411,Marea,30
+461,Maverick,32
+462,Megastar,32
+463,Monarch,32
+464,Mondeo,32
+412,Multipla,30
+466,Mustang GT,32
+468,Orion,32
+413,Other,30
+414,Palio,30
+415,Panda,30
+469,PickUp,32
+470,Probe,32
+416,Punto,30
+417,Punto Evo,30
+418,Qubo,30
+419,Regata,30
+420,Ritmo,30
+503,Safari,36
+504,Savana,36
+421,Sedici,30
+422,Seicento,30
+423,Siena,30
+505,Sierra,36
+474,Sierra,32
+472,S-Max,32
+424,Stilo,30
+475,Sport Trac,32
+476,Streetka,32
+484,SUP,33
+507,Suburban,36
+478,Tempo,32
+425,Tempra,30
+479,Thunderbird,32
+480,Tourneo Connect,32
+481,Tourneo Courier,32
+482,Transit,32
+485,Tunland,33
+427,UNO,30
+486,View C1 Minibus,33
+483,Windstar,32
+510,Yukon Xl,36
+508,Terrain,36
+515,Accord,38
+520,CR-V,38
+528,Jazz,38
+535,Pilot,38
+549,Accent,40
+552,Azera,40
+553,Centennial,40
+557,Elantra,40
+560,Genesis,40
+562,Grand i10,40
+563,Grand Santa Fe,40
+566,i10,40
+568,i30,40
+569,i40,40
+575,Santa Fe,40
+576,Sonata,40
+580,Tucson,40
+590,FX35,41
+591,FX37,41
+593,FX50,41
+594,G,41
+603,Q30,41
+605,Q50,41
+606,Q60,41
+607,Q70,41
+610,QX50,41
+611,QX56,41
+612,QX60,41
+613,QX70,41
+614,QX80,41
+551,Atos Prime,40
+516,City,38
+518,Civic Hybrid,38
+519,Civic IMA,38
+554,County,40
+555,Coupe,40
+521,CR-X,38
+556,Crete,40
+522,CR-Z,38
+523,Crosstour,38
+524,Element,38
+587,EX,41
+588,EX35,41
+558,Excel,40
+512,Florid,37
+525,FR-V,38
+589,FX,41
+592,FX45,41
+596,G35,41
+597,G37,41
+559,Galloper,40
+561,Getz,40
+564,Grandeur,40
+595,G-Series,41
+544,H1,39
+545,H2,39
+546,H3,39
+547,H3T,39
+548,HX,39
+526,HRV,38
+567,i20,40
+598,i30,41
+599,i35,41
+527,Insight,38
+570,iX20,40
+571,iX35,40
+572,iX55,40
+600,J30,41
+601,JX,41
+529,Legend,38
+602,M,41
+573,Matrix,40
+530,MR-V,38
+531,NSX,38
+532,Odyssey,38
+534,Passport,38
+574,Pony,40
+536,Prelude,38
+604,Q45,41
+608,QX35,41
+609,QX4,41
+537,Ridgeline,38
+538,S2000,38
+540,Stream,38
+539,S500,38
+577,Terracan,40
+578,Tiburon,40
+579,Trajet,40
+581,Veloster,40
+582,Veracruz,40
+583,Verna,40
+541,Vezel,38
+542,Vigor,38
+513,Wingle,37
+615,X35,41
+584,XG 30,40
+585,XG300,40
+586,XG350,40
+543,Z,38
+640,F-Type,46
+641,S-Type,46
+645,XE,46
+646,XF,46
+650,XJ,46
+658,Cherokee,47
+661,Compass,47
+662,Grand Cherokee,47
+666,Renegade,47
+669,Wrangler,47
+675,Candenza,49
+676,Carens,49
+677,Carnival,49
+680,Cerato,49
+681,Clarus,49
+685,Mohave,49
+687,Optima,49
+688,Picanto,49
+690,Quoris,49
+691,Rio,49
+695,Sorento,49
+696,Soul,49
+706,111,53
+707,1117,53
+708,1118,53
+709,1119,53
+710,112,53
+716,350,54
+702,Agera,51
+617,Amigo,43
+618,Ascender,43
+717,Aventador,54
+619,Axiom,43
+674,Borrego,49
+678,Carnival II,49
+703,CCX,51
+679,Ceed,49
+659,Commanche,47
+660,Commander,47
+718,Countach,54
+630,Daily,44
+620,D-Max,43
+682,Forte,49
+639,F-Pace,46
+663,Grand Wagoneer,47
+711,Granta,53
+671,H2,48
+621,i Mark,43
+622,Impulse,43
+633,J5,45
+632,J4,45
+634,J6,45
+712,Kalina II,53
+683,Koup,49
+635,LCV,45
+636,M1,45
+637,M5,45
+684,Magentis,49
+631,Massif,44
+701,Mini Van,50
+616,MXT,42
+713,Niva,53
+623,NPR,43
+624,Oasis,43
+686,Opirus,49
+665,Patriot,47
+714,Priora,53
+689,Pride,49
+626,Reward-NP,43
+625,Revert-NP,43
+627,Rodeo,43
+667,Rubicon,47
+638,S3,45
+693,Sephia,49
+694,Shuma II,49
+697,Soul EV,49
+642,Sovereign,46
+698,Spectra,49
+628,Stylus,43
+699,Sportage,49
+672,SY6483,48
+715,Taiga,53
+629,Trooper,43
+700,Venga,49
+668,Wagoneer,47
+670,Wrangler Unlimited,47
+704,X-BOW,52
+648,XFR,46
+649,XFR-S,46
+647,XF-Type,46
+652,XJR,46
+651,XJ-Type,46
+654,XK,46
+656,XKR,46
+657,XKR-S,46
+655,XK-Type,46
+643,X - Type,46
+644,X-Type,46
+745,Range Rover,56
+746,Range Rover Evoque,56
+747,Range Rover Sport,56
+752,ES,58
+754,IS,58
+758,LS,58
+759,LX,58
+763,RX,58
+766,Continential,59
+769,MKC,59
+772,MKX,59
+773,MKZ,59
+774,Navigator,59
+793,Granturismo,63
+795,Quattroporte,63
+799,2,65
+800,3,65
+803,6,65
+809,CX-3,65
+810,CX-5,65
+812,CX-9,65
+797,57,64
+798,62,64
+805,626,65
+804,6 Ultra,65
+782,7,61
+806,929,65
+785,Armada,62
+765,Avaitor,59
+807,B-Series,65
+808,BT-50,65
+787,Coupe,63
+788,Coupe / Spyder,63
+750,CT,58
+751,CT 200H,58
+748,CV-9,57
+811,CX-7,65
+736,Defender,56
+725,Delta,55
+813,Demio,65
+719,Diablo,54
+738,Discovery Sport,56
+814,E2000,65
+776,Elan,60
+777,Elise,60
+778,Esprit,60
+779,Europa,60
+780,Evora,60
+781,Exige,60
+726,Flavia,55
+739,Freelander,56
+740,Freelander V6,56
+727,FX-Series,55
+720,Gallardo,54
+790,Grancabrio,63
+789,Ghibli,63
+791,Gransport,63
+753,GS,58
+721,Huracan,54
+741,HSE V8,56
+755,IS-C,58
+756,IS-F,58
+757,LFA,58
+722,LM,54
+742,LR2,56
+743,LR3,56
+744,LR4,56
+728,Lybra,55
+767,LS,59
+794,MC12,63
+815,Miata,65
+723,Miura,54
+770,MKS,59
+771,MKT,59
+768,MK-T,59
+724,Murcielago,54
+816,MPV,65
+729,Musa,55
+817,MX-3,65
+818,MX-5,65
+819,MX-6,65
+820,Navajo,65
+760,NX,58
+730,Phedra,55
+822,Premacy,65
+761,RC,58
+762,RC F,58
+749,S,57
+783,S5,61
+764,SC,58
+786,Scorpio,62
+796,Spyder,63
+731,Thema,55
+732,Thesis,55
+775,Town Car,59
+784,U6,61
+733,Voyager,55
+734,Y,55
+848,C 63 AMG,67
+849,C-Class,67
+858,E 63 AMG,67
+859,E-Class,67
+863,G-Class,67
+865,GL-Class,67
+875,ML 63 AMG,67
+877,S 63 AMG,67
+879,S-Class,67
+883,Sl-Class,67
+917,Cooper,70
+918,Cooper Clubman,70
+919,Cooper Countryman,70
+840,190,67
+841,240/260/280,67
+905,3,69
+842,300/350/380,67
+906,350,69
+843,400/420,67
+907,5,69
+844,500/560,67
+832,540C,66
+833,570S,66
+834,650S,66
+909,6,69
+835,675LT,66
+910,750,69
+845,A 45 AMG,67
+846,A-Class,67
+847,B-Klasse Electric Drive,67
+851,CLA-Klasse,67
+852,CLC-Class,67
+850,CL-Class,67
+853,CLK-Class,67
+854,CLS 63 AMG,67
+856,CLS-Class,67
+855,CLS Shooting Brake,67
+920,Cooper S,70
+895,Cougar,68
+921,Coupe,70
+860,E-Series,67
+836,F1,66
+861,G 63 AMG,67
+862,G 65 AMG,67
+866,GLA-Class,67
+867,GLA-Klasse,67
+868,GLC-Class,67
+869,GLE,67
+870,GLE 63 AMG,67
+871,GLE-Class,67
+872,GLE-Coupe,67
+873,GLK-Class,67
+896,Grand Marquis,68
+911,GS,69
+864,G-Series,67
+897,Marauder,68
+899,Marquis,68
+898,Mariner,68
+874,M-Class,67
+912,MG TF,69
+913,MG ZR,69
+914,MG ZS,69
+916,Midget,69
+900,Milan,68
+901,Montego,68
+902,Mountaineer,68
+837,MP4-12C,66
+838,P1,66
+922,Paceman,70
+823,Protege,65
+876,R-Class,67
+923,Roadster,70
+824,RX-6,65
+825,RX-7,65
+826,RX-8,65
+878,S 65 AMG,67
+903,Sable,68
+880,S-Class Maybach,67
+839,SLR,66
+882,SL 65 AMG,67
+884,SLR,67
+885,SLR McLaren,67
+886,SLS,67
+887,SLS AMG,67
+888,SLS AMG Elektro,67
+889,SLS AMG Roadster,67
+890,Sprinter,67
+827,T 3500,65
+828,Tribute,65
+892,Vaneo,67
+893,Viano,67
+894,Vito,67
+891,V-Klasse,67
+829,Xedos,65
+830,Xedos 9,65
+904,Zephyr,68
+928,ASX,72
+948,Lancer,72
+950,Lancer EX,72
+957,Outlander,72
+958,Pajero,72
+974,Altima,74
+977,Patrol,74
+978,Juke,74
+981,370Z,74
+985,Armada,74
+993,GT-R,74
+994,Maxima,74
+997,Murano,74
+1000,Pathfinder,74
+1003,Patrol Safari,74
+1011,Sentra,74
+1013,Sunny,74
+1016,Tiida,74
+1021,Xterra,74
+1022,Xtrail,74
+979,300Z,74
+980,350Z,74
+971,3-Wheeler,73
+969,4-Apr,73
+968,Aero 8,73
+972,Aero Coupe,73
+982,Almera,74
+983,Almera Tino,74
+929,Attrage,72
+986,Atleon 140,74
+987,Bluebird,74
+988,Cabstar,74
+930,Canter,72
+931,Carisma,72
+989,Cedric,74
+932,Celeste,72
+990,Civilian,74
+933,Colt,72
+934,Colt Neu,72
+935,Cordia,72
+924,Countryman,71
+991,Cube,74
+1025,Cutlass,76
+936,Delica,72
+938,Eclipse,72
+939,Electric Vehicle,72
+940,Endeavor,72
+941,Evolution,72
+942,Fortis,72
+943,Galant,72
+992,Gloria,74
+944,Grandis,72
+945,I-Miev,72
+946,L200,72
+947,L300,72
+949,Lancer Evolution,72
+951,Lancer Fortis,72
+984,LEAF,74
+1023,M400,75
+1024,M600,75
+952,Magna,72
+995,Micra,74
+925,Mini II,71
+996,Minivan,74
+953,Minivan,72
+954,Mirage,72
+956,Nativa,72
+998,Navara,74
+999,Note,74
+926,Paceman,71
+959,Pajero Pinin,72
+1001,Pathfinder Classic,74
+1002,Patrol GR,74
+1004,Pickup,74
+960,PickUp,72
+1005,Pixo,74
+967,Plus 4,73
+973,Plus 8,73
+1006,Primera,74
+1007,Pulsar,74
+1008,Qashqai,74
+1009,Quest,74
+961,Rosa,72
+1010,S130,74
+962,Sapporo,72
+1026,Silhouette,76
+1012,Skyline,74
+963,Space Star,72
+965,SpaceWagon,72
+964,Space Wagon,72
+1014,TEANA,74
+1015,Terrano,74
+1027,Toronado,76
+1017,Titan,74
+1018,UD,74
+1019,Urvan,74
+1020,Versa,74
+1061,2008,80
+1065,208,80
+1066,3008,80
+1067,301,80
+1070,308,80
+1077,5008,80
+1080,508,80
+1091,RCZ,80
+1120,Boxster,83
+1121,Cayenne,83
+1122,Cayman,83
+1124,Panamera,83
+1058,106,80
+1059,107,80
+1060,108,80
+1130,1500,85
+1062,205,80
+1063,206,80
+1064,207,80
+1068,306,80
+1069,307,80
+1071,4007,80
+1072,4008,80
+1074,406,80
+1075,407,80
+1076,408,80
+1078,504,80
+1079,505,80
+1081,604,80
+1082,605,80
+1083,607,80
+1084,807,80
+1099,911 Carrera,83
+1100,911 Carrera 4,83
+1101,911 Carrera 4 GTS,83
+1102,911 Carrera 4S,83
+1103,911 Carrera GTS,83
+1104,911 Carrera S,83
+1105,911 GT2,83
+1107,911 GT3,83
+1108,911 GT3 RS,83
+1109,911 Speedster,83
+1110,911 Targa 4,83
+1111,911 Targa 4S,83
+1112,911 Targa GTS,83
+1113,911 Turbo,83
+1114,911 Turbo S,83
+1115,918,83
+1116,928,83
+1117,944,83
+1118,968,83
+1119,9FF,83
+1028,Adam,77
+1029,Agila,77
+1030,Ampera,77
+1031,Antara,77
+1033,Astra OPC,77
+1032,Astra,77
+1085,Bipper,80
+1086,Boxer,80
+1034,Cascada,77
+1035,Combo,77
+1036,Corsa,77
+1087,Expert,80
+1037,Frontera,77
+1125,Gen-2,84
+1095,Grand AM,82
+1038,GT,77
+1096,GTO,82
+1055,Huayra,79
+1039,Insignia,77
+1040,Insignia Country Tourer,77
+1088,Ion,80
+1041,Kadett,77
+1042,Karl,77
+1123,Macan,83
+1043,Meriva,77
+1044,Mokka,77
+1045,Omega,77
+1089,Partner,80
+1090,RC7,80
+1127,Savvy,84
+1046,Signum,77
+1097,Solstice,82
+1094,Speedster,81
+1047,Speedster,77
+1054,Spirra,78
+1048,Tigra,77
+1049,Tigra Twin Top,77
+1050,Vectra,77
+1051,Vita,77
+1128,Waja,84
+1098,Wave,82
+1129,Wira,84
+1092,X Line,80
+1052,Zafira,77
+1056,Zonda,79
+1132,Captur,86
+1136,Duster,86
+1142,Koleos,86
+1147,Megane,86
+1155,Symbol,86
+1165,Ghost,87
+1167,Phantom,87
+1178,Wraith,87
+1189,900,89
+1190,9000,89
+1186,3-Sep,89
+1187,5-Sep,89
+1188,9-7X,89
+1218,Actyon,94
+1193,Alhambra,90
+1194,Altea,90
+1195,Arosa,90
+1225,B9 Tribeca,95
+1226,BRZ,95
+1216,C8,93
+1204,Citigo,91
+1133,Clio,86
+1134,Clio RS,86
+1196,Cordoba,90
+1163,Corniche,87
+1217,D12,93
+1135,Dokker,86
+1164,Drophead,87
+1137,Espace,86
+1197,Exeo,90
+1205,Fabia,91
+1206,Felicia,91
+1138,Fluence,86
+1139,Fluence Elektro,86
+1227,Forester,95
+1212,Forfour,92
+1213,Fortwo,92
+1199,Ibiza,90
+1228,Impreza,95
+1200,Inca,90
+1229,Justy,95
+1230,Justy G3X,95
+1140,Kadjar,86
+1219,Korando,94
+1220,Kyron,94
+1141,Kangoo,86
+1143,Laguna,86
+1144,Latitude,86
+1180,Land,88
+1231,Legacy,95
+1201,Leon,90
+1145,Logan,86
+1146,Master,86
+1202,Mii,90
+1148,Modus,86
+1221,Musso,94
+1207,Octavia,91
+1166,Park Ward,87
+1168,Phantom Series II,87
+1149,R12,86
+1150,R19,86
+1151,R9,86
+1208,Rapid,91
+1222,Rexton,94
+1223,Rodius,94
+1209,Roomster,91
+1181,Rover 25,88
+1182,Rover 45,88
+1183,Rover 75,88
+1184,Rover Streetwise,88
+1191,Saab 9-3 X,89
+1192,Saab 9-4X,89
+1152,Safrane,86
+1153,Sandero,86
+1154,Scenic,86
+1170,Silver Cloud,87
+1171,Silver Race,87
+1172,Silver Seraph,87
+1173,Silver Shadow II,87
+1174,Silver Shadow One,87
+1175,Silver Spur,87
+1176,Silver Spur II,87
+1177,Silver Wraith,87
+1214,Smart Fortwo Elektro,92
+1215,Smart roadster,92
+1210,Superb,91
+1224,Tivoli,94
+1203,Toledo,90
+1156,Trafic,86
+1233,Trezia,95
+1157,Twingo,86
+1158,Twizy,86
+1185,VL 75,88
+1160,Wind,86
+1211,Yeti,91
+1162,ZOE,86
+1161,ZOE,86
+1239,APV,96
+1242,Carry,96
+1243,Celerio,96
+1245,Ertiga,96
+1246,Grand Vitara,96
+1248,Jimny,96
+1249,Kizashi,96
+1268,86,98
+1271,Avalon,98
+1276,Camry,98
+1280,Corolla,98
+1286,FJ Cruiser,98
+1287,Fortuner,98
+1292,Innova,98
+1294,Land Cruiser,98
+1299,Prado,98
+1300,Previa,98
+1301,Prius,98
+1303,RAV4,98
+1318,Yaris,98
+1322,Beetle,100
+1331,Golf,100
+1333,Golf R,100
+1336,Jetta,100
+1260,1618,97
+1267,4Runner,98
+1238,Alto,96
+1240,APV Van,96
+1321,Amarok,100
+1269,Aurion,98
+1270,Auris,98
+1272,Avanza,98
+1273,Avensis,98
+1274,Avensis Verso,98
+1275,Aygo,98
+1241,Baleno,96
+1323,Bora,100
+1324,Cabrio,100
+1326,Caddy,100
+1277,Carina,98
+1327,CC,100
+1278,Celica,98
+1244,Ciaz,96
+1279,Coaster,98
+1281,Corolla Verso,98
+1282,Corona,98
+1328,Crafter,100
+1283,Cressida,98
+1284,Crown,98
+1285,Echo,98
+1329,EOS,100
+1330,Eurovan,100
+1332,Golf Plus,100
+1334,Golf R32,100
+1288,GT86,98
+1335,GTI,100
+1289,Hiace,98
+1291,Hilux,98
+1247,Ignis,96
+1261,Indica,97
+1293,IQ,98
+1295,Land Cruiser 70,98
+1296,Land Cruiser V8,98
+1250,Liana,96
+1263,Manza,97
+1298,MR2,98
+1297,MR 2,98
+1302,Prius+,98
+1264,Safari,97
+1304,Scion,98
+1305,Sequoia,98
+1306,Sienna,98
+1307,Solara,98
+1251,Splash,96
+1308,Starlet,98
+1309,Supra,98
+1254,SX4,96
+1252,Swift,96
+1255,SX4 S-Cross,96
+1265,Telcoline,97
+1310,Tacoma,98
+1311,Tercel,98
+1320,Tigr,99
+1234,Tribeca,95
+1312,Tundra,98
+1313,Urban Cruiser,98
+1314,Venza,98
+1256,Verona,96
+1315,Verso,98
+1316,Verso S,98
+1257,Vitara,96
+1258,Wagon R+,96
+1235,WRX,95
+1236,WRX STI,95
+1317,XA,98
+1266,Xenon,97
+1259,XL7,96
+1237,XV,95
+1319,Zalas,98
+1340,Passat,100
+1346,Scirocco,100
+1349,Tiguan,100
+1350,Touareg,100
+1357,960,101
+1365,S90,101
+1373,V90,101
+1374,XC60,101
+1376,XC90,101
+1386,A4,6
+1390,tst,4
+1391,dfadsfdfd,3
+1392,ewetet,2
+1378,GT,102
+1,145,1
+1393,test,2
+1394,test,2
+1395,DB11,5
+1396,DB11 Volante,5
+1415,Continental,59
+1397,DB9 Volante,5
+1398,A5 Sportback,6
+1399,Bentayga,8
+1414,G,41
+1400,4-Series Convertible,9
+1401,M4 Convertible,9
+1402,ATS Coupe,14
+1403,ATS V Coupe,14
+1404,CT6,14
+1416,ML 350,67
+1405,XT5,14
+1406,XTS V,14
+1407,812,29
+1408,GTC4,29
+1409,PORTIFINO,29
+1417,ML 500,67
+1418,Talisman,86
+1419,Scirocco r,100
+1351,Touran,100
+1411,Terrain,36
+1420,V940,101
+1057,1007,80
+705,110,53
+355,125,29
+389,128,30
+831,12C,66
+5,159,1
+1179,200,88
+102,2er Active Tourer,9
+247,300,20
+927,3000GT,72
+1355,745,101
+1356,850,101
+1358,C30,101
+1359,C70,101
+1421,ATS V Coupe,14
+1262,Indigo,97
+1337,LT,100
+1338,Lupo,100
+1379,MF3,102
+1380,MF4,102
+1381,MF5,102
+1387,Model S,104
+1388,Model X,104
+1339,Multivan,100
+1382,Oting,103
+1341,Passat Variant,100
+1342,Phaeton,100
+1343,Polo,100
+1344,Rabbit,100
+1383,Rich,103
+1361,S40,101
+1362,S60,101
+1363,S70,101
+1364,S80,101
+1345,Santana,100
+1347,Sharan,100
+1385,Shelby GT500,32
+1348,SpaceFox,100
+1412,Terrain,36
+1352,Transporter,100
+1369,V40,101
+1366,V 40 (2012),101
+1367,V 40 Cross Country,101
+1370,V50,101
+1371,V60,101
+1368,V 60 Cross Country,101
+1372,V70,101
+1353,Vento,100
+1375,XC70,101
+1377,XC90 (2014),101
+1384,Yumsun,103
+1410,Terrain,36
+801,323,65
+1073,405,80
+802,5,65
+396,500X,30
+908,550,69
+1354,740,101
+1106,911 GT2 RS,83
+970,Aero Coupe,73
+429,Aerostar,32
+65,All Road Quattro,6
+550,Atos,40
+1131,Avantime,86
+184,B11 Oriental Son,17
+673,Bongo III,49
+290,C8,21
+1325,Cabriolet,100
+1093,Cevennes,81
+517,Civic,38
+327,Delta,25
+937,Diamante,72
+737,Discovery,56
+303,Duster,23
+857,E 55 AMG,67
+491,Emgrand 7,35
+167,Fleetwood,14
+1198,FR Series,90
+407,Freemont,30
+14,Giulietta,1
+792,Gransport Spyder,63
+458,GT,32
+565,H1,40
+1290,Highlander,98
+1413,G,41
+664,Liberty,47
+915,MG ZT,69
+955,Montero,72
+467,Mustang Shelby GT500,32
+263,New Yorker,20
+349,Nitro,26
+533,Odyssey J,38
+1232,Outback,95
+821,Persona,65
+966,Roadster,73
+1360,S 60 Cross Country,101
+1126,Saga,84
+692,Sedona,49
+1169,Seraph,87
+881,SL 63 AMG,67
+170,SRX,14
+1253,Swift Dzire,96
+236,Trail Blazer,18
+426,Ulysse,30
+50,Vanquish My 2014,5
+1159,Vel Satis,86
+514,Wingle 3,37
+653,XJS,46
+735,Ypsilon,55
+1053,Zafira Tourer,77
+1422,Model S,104
